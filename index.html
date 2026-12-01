@@ -3,6 +3,7 @@
    <head>
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="description" content="Portfolio of Aniket Singh — Aspiring Software Developer, Python Developer, and Data & AI Enthusiast.">
 
       <!--=============== FAVICON ===============-->
       <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
@@ -16,60 +17,442 @@
       <!--=============== CSS ===============-->
       <link rel="stylesheet" href="assets/css/styles.css">
 
-      <title>Responsive portfolio website Anid - Bedimcode</title>
+      <title>Aniket Singh | Developer Portfolio</title>
    </head>
    <body>
       <!--==================== HEADER ====================-->
       <header class="header" id="header">
+         <div class="blob-animate"></div>
 
+         <nav class="nav container">
+            <a href="#" class="nav__logo">AS</a>
+
+            <div class="nav__menu">
+               <ul class="nav__list">
+                  <li>
+                     <a href="#about" class="nav__link">About</a>
+                  </li>
+
+                  <li>
+                     <a href="#projects" class="nav__link">Projects</a>
+                  </li>
+
+                  <li>
+                     <a href="#contact" class="nav__link">Contact</a>
+                  </li>
+               </ul>
+            </div>
+         </nav>
       </header>
 
       <!--==================== MAIN ====================-->
       <main class="main">
          <!-- CUSTOM CURSOR -->
-         
+         <div class="cursor"></div>
+
          <!--==================== HOME ====================-->
          <section class="home section">
-            
-            
+            <div class="home__shadow"></div>
+
+            <div class="home__container container grid">
+               <div class="home__data">
+                  <h3 class="home__greeting">Hello, I'm</h3>
+                  <h1 class="home__name">Aniket <br> Singh</h1>
+               </div>
+
+               <div class="home__image">
+                  <div class="blob-animate"></div>
+                  <img src="assets/img/Own.png" alt="Aniket Singh portrait" class="home__perfil">
+               </div>
+
+               <div class="home__info">
+                  <h3 class="home__split">Python &amp; Web</h3>
+                  <h2 class="home__profession-1">Developer</h2>
+                  <h2 class="home__profession-2">&amp; Data/AI</h2>
+               </div>
+
+               <div class="home__social">
+                  <a href="https://github.com/aniketsinghh23" target="_blank" rel="noopener noreferrer" class="home__social-link" aria-label="GitHub">
+                     <i class="ri-github-line"></i>
+                  </a>
+
+                  <a href="mailto:aniket.singhh23@gmail.com" class="home__social-link" aria-label="Email">
+                     <i class="ri-mail-line"></i>
+                  </a>
+               </div>
+
+               <a href="assets/img/AniketResumeN.jpg" download="Aniket-Singh-Resume.jpg" target="_blank" class="home__cv">
+                  RESUME <i class="ri-file-list-2-line"></i>
+               </a>
+            </div>
          </section>
 
          <!--==================== ABOUT ====================-->
          <section class="about section" id="about">
-            
+            <div class="about__shadow"></div>
+
+            <div class="about__container container grid">
+               <div class="about__data">
+                  <h2 class="section__title">
+                     <span>About</span>
+                     <br> Me
+                  </h2>
+
+                  <p class="about__description">
+                     I'm <b>Aniket Singh</b>, a Computer Science undergraduate passionate about building practical software, exploring <b>AI</b>, and solving real-world problems through technology. I enjoy working with <b>Python, web development, data engineering</b>, and intelligent applications, while continuously improving my skills through projects and hands-on experience. My goal is to grow into a versatile software developer who builds meaningful, reliable, and user-focused products.
+                  </p>
+
+                  <a href="assets/img/AniketResumeN.jpg" download="Aniket-Singh-Resume.jpg" target="_blank" class="button">
+                     Resume <i class="ri-file-list-2-line"></i>
+                  </a>
+               </div>
+
+               <div class="about__image">
+                  <div class="blob-animate"></div>
+                  <div class="blob-animate"></div>
+                  <img src="assets/img/Own.png" alt="Aniket Singh" class="about__perfil">
+               </div>
+            </div>
          </section>
 
          <!--==================== PROJECTS ====================-->
          <section class="projects section" id="projects">
-            
+            <h2 class="section__title">
+               Featured <br>
+               <span>Projects</span>
+            </h2>
+
+            <div class="projects__container container grid">
+               <div class="projects__swiper swiper">
+                  <div class="swiper-wrapper">
+                     <article class="projects__card swiper-slide">
+                        <div class="blob"></div>
+
+                        <div class="projects__number">
+                           <h1>01</h1>
+                           <h3>AI / EdTech</h3>
+                        </div>
+
+                        <div class="projects__data">
+                           <h1 class="projects__title">GapFinder AI</h1>
+                           <p class="projects__subtitle">Overview &amp; Stack</p>
+                           <p class="projects__description">
+                              An AI-powered learning assistant that analyzes study materials and identifies knowledge gaps, generates targeted questions, evaluates weak topics, and creates personalized revision plans. Built using AI, retrieval-based workflows, Vercel AI SDK, and Groq.
+                           </p>
+                        </div>
+
+                        <div class="projects__image">
+                           <img src="assets/img/projects-1.png" alt="GapFinder AI project" class="projects__img">
+                           <a href="https://github.com/aniketsinghh23/GapFinder_AI" target="_blank" rel="noopener noreferrer" class="projects__button" aria-label="View GapFinder AI on GitHub">
+                              <i class="ri-arrow-right-up-double-line"></i>
+                           </a>
+                        </div>
+                     </article>
+
+                     <article class="projects__card swiper-slide">
+                        <div class="blob"></div>
+
+                        <div class="projects__number">
+                           <h1>02</h1>
+                           <h3>Cybersecurity / AI</h3>
+                        </div>
+
+                        <div class="projects__data">
+                           <h1 class="projects__title">ScamShield AI</h1>
+                           <p class="projects__subtitle">Overview &amp; Stack</p>
+                           <p class="projects__description">
+                              A web-based scam detection platform designed to help users identify suspicious messages and potential online scams through intelligent analysis, with user authentication and a structured security-focused interface. Built using Python, Flask, and SQLite.
+                           </p>
+                        </div>
+
+                        <div class="projects__image">
+                           <img src="assets/img/projects-2.png" alt="ScamShield AI project" class="projects__img">
+                           <a href="https://github.com/aniketsinghh23/ScamShield.git" target="_blank" rel="noopener noreferrer" class="projects__button" aria-label="View ScamShield AI on GitHub">
+                              <i class="ri-arrow-right-up-double-line"></i>
+                           </a>
+                        </div>
+                     </article>
+
+                     <article class="projects__card swiper-slide">
+                        <div class="blob"></div>
+
+                        <div class="projects__number">
+                           <h1>03</h1>
+                           <h3>Web Development</h3>
+                        </div>
+
+                        <div class="projects__data">
+                           <h1 class="projects__title">Life in Loops</h1>
+                           <p class="projects__subtitle">Overview &amp; Stack</p>
+                           <p class="projects__description">
+                              A cozy, immersive music website inspired by anime-style environments, featuring illustrated room experiences, atmospheric visuals, and a creative music-focused interface using React and modern frontend tools.
+                           </p>
+                        </div>
+
+                        <div class="projects__image">
+                           <img src="assets/img/projects-5.png" alt="Life in Loops project" class="projects__img">
+                           <a href="https://github.com/aniketsinghh23" target="_blank" rel="noopener noreferrer" class="projects__button" aria-label="View Life in Loops on GitHub">
+                              <i class="ri-arrow-right-up-double-line"></i>
+                           </a>
+                        </div>
+                     </article>
+
+                     <article class="projects__card swiper-slide">
+                        <div class="blob"></div>
+
+                        <div class="projects__number">
+                           <h1>04</h1>
+                           <h3>Data Engineering / AI</h3>
+                        </div>
+
+                        <div class="projects__data">
+                           <h1 class="projects__title">AnytimeInvest Data Pipeline</h1>
+                           <p class="projects__subtitle">Overview &amp; Stack</p>
+                           <p class="projects__description">
+                              Developed a data engineering workflow integrating 9 source systems and 24 tables, organizing data into a dimensional Star Schema with 6 dimensions and 5 fact tables, alongside API development and AI-powered investment summaries.
+                           </p>
+                        </div>
+
+                        <div class="projects__image">
+                           <img src="assets/img/projects-4.png" alt="AnytimeInvest Data Pipeline project" class="projects__img">
+                           <a href="https://github.com/aniketsinghh23" target="_blank" rel="noopener noreferrer" class="projects__button" aria-label="View AnytimeInvest Data Pipeline on GitHub">
+                              <i class="ri-arrow-right-up-double-line"></i>
+                           </a>
+                        </div>
+                     </article>
+
+                     <article class="projects__card swiper-slide">
+                        <div class="blob"></div>
+
+                        <div class="projects__number">
+                           <h1>05</h1>
+                           <h3>Python / Web Development</h3>
+                        </div>
+
+                        <div class="projects__data">
+                           <h1 class="projects__title">SitePulse</h1>
+                           <p class="projects__subtitle">Overview &amp; Stack</p>
+                           <p class="projects__description">
+                              A Flask-based website diagnostics tool that evaluates DNS, network connectivity, HTTP response, SSL status, and website performance, presenting results through a diagnostic score and historical tracking.
+                           </p>
+                        </div>
+
+                        <div class="projects__image">
+                           <img src="assets/img/projects-3.png" alt="SitePulse project" class="projects__img">
+                           <a href="https://github.com/aniketsinghh23" target="_blank" rel="noopener noreferrer" class="projects__button" aria-label="View SitePulse on GitHub">
+                              <i class="ri-arrow-right-up-double-line"></i>
+                           </a>
+                        </div>
+                     </article>
+                  </div>
+
+                  <div class="swiper-pagination"></div>
+               </div>
+            </div>
          </section>
 
          <!--==================== WORK ====================-->
          <section class="work section">
+            <h2 class="section__title">
+               <span>Experience &amp;</span>
+               <br> Education
+            </h2>
 
+            <div class="work__container container grid">
+               <div class="work__tabs">
+                  <button type="button" class="work__button work-active" data-target="#experience">
+                     Experience <i class="ri-briefcase-3-line"></i>
+                  </button>
+
+                  <button type="button" class="work__button" data-target="#education">
+                     Education <i class="ri-graduation-cap-line"></i>
+                  </button>
+               </div>
+
+               <div class="work__area">
+                  <div class="work__line"></div>
+
+                  <!-- CONTENT EXPERIENCE -->
+                  <div class="work__content work-active" data-content id="experience">
+                     <div class="work__card">
+                        <div class="work__data">
+                           <div>
+                              <h1 class="work__title">Frontend Development <br> Intern</h1>
+                              <h3 class="work__subtitle">Zidio Pvt. Ltd.</h3>
+                           </div>
+
+                           <h2 class="work__year">2 months</h2>
+                        </div>
+
+                        <p class="work__description">
+                           Completed a 2-week frontend development internship working with HTML, CSS, and JavaScript. Developed frontend components and worked on an Admin Analytics Dashboard project, focusing on responsive interfaces and practical web development.
+                        </p>
+                     </div>
+
+                     <div class="work__card">
+                        <div class="work__data">
+                           <div>
+                              <h1 class="work__title">Data Engineering &amp; <br> AI Intern</h1>
+                              <h3 class="work__subtitle">AnytimeInvest</h3>
+                           </div>
+
+                           <h2 class="work__year">2026</h2>
+                        </div>
+
+                        <p class="work__description">
+                           Worked on data engineering and AI-related workflows involving multi-source data integration, Spark/Databricks, dimensional data modeling, backend APIs, and AI-powered investment insights.
+                        </p>
+                     </div>
+                  </div>
+
+                  <!-- CONTENT EDUCATION -->
+                  <div class="work__content" data-content id="education">
+                     <div class="work__card">
+                        <div class="work__data">
+                           <div>
+                              <h1 class="work__title">B.Tech – Computer Science <br> &amp; Engineering</h1>
+                              <h3 class="work__subtitle">Amity University Chhattisgarh, Raipur</h3>
+                           </div>
+
+                           <h2 class="work__year">2023 – 2027</h2>
+                        </div>
+
+                        <p class="work__description">
+                           Undergraduate student building foundations in software engineering, Python programming, data structures, databases, AI, web technologies, and cloud computing through coursework and hands-on projects.
+                        </p>
+                     </div>
+                  </div>
+               </div>
+            </div>
          </section>
 
          <!--==================== SERVICES ====================-->
          <section class="services section">
+            <h2 class="section__title">Skills &amp; <span>Services</span></h2>
 
-         </section>
+            <div class="services__container container grid">
+               <div class="services__card services-open">
+                  <div class="blob"></div>
 
-         <!--==================== TESTIMONIALS ====================-->
-         <section class="testimonials section">
+                  <div class="services__data">
+                     <h2 class="services__title">Software &amp; Web Development</h2>
+                     <p class="services__description">
+                        Building responsive web applications, Python-powered tools, and practical software projects with clean functionality and user-focused design.
+                     </p>
+                  </div>
 
+                  <div class="services__info">
+                     <h3 class="services__subtitle">Skills &amp; Tools</h3>
+
+                     <ul class="services__skills">
+                        <li class="services__skill">Python</li>
+                        <li class="services__skill">Flask</li>
+                        <li class="services__skill">JavaScript</li>
+                        <li class="services__skill">React</li>
+                        <li class="services__skill">HTML</li>
+                        <li class="services__skill">CSS</li>
+                        <li class="services__skill">REST APIs</li>
+                        <li class="services__skill">Git</li>
+                        <li class="services__skill">GitHub</li>
+                     </ul>
+                  </div>
+
+                  <button type="button" class="services__button" aria-label="Toggle Software and Web Development skills">
+                     <i class="ri-arrow-down-s-line"></i>
+                  </button>
+               </div>
+
+               <div class="services__card services-close">
+                  <div class="blob"></div>
+
+                  <div class="services__data">
+                     <h2 class="services__title">Data &amp; AI Solutions</h2>
+                     <p class="services__description">
+                        Exploring intelligent applications, data pipelines, AI integrations, data analysis, and automation to turn raw information into useful solutions.
+                     </p>
+                  </div>
+
+                  <div class="services__info">
+                     <h3 class="services__subtitle">Skills &amp; Tools</h3>
+
+                     <ul class="services__skills">
+                        <li class="services__skill">SQL</li>
+                        <li class="services__skill">PySpark</li>
+                        <li class="services__skill">Databricks</li>
+                        <li class="services__skill">Data Engineering</li>
+                        <li class="services__skill">AI Integration</li>
+                        <li class="services__skill">Machine Learning Fundamentals</li>
+                        <li class="services__skill">Data Modeling</li>
+                     </ul>
+                  </div>
+
+                  <button type="button" class="services__button" aria-label="Toggle Data and AI Solutions skills">
+                     <i class="ri-arrow-down-s-line"></i>
+                  </button>
+               </div>
+            </div>
          </section>
 
          <!--==================== CONTACT ====================-->
          <section class="contact section" id="contact">
-            
+            <div class="contact__container container grid">
+               <div class="contact__data">
+                  <h2 class="section__title">Contact Me</h2>
+
+                  <p class="contact__description">Tell me about your next project.</p>
+
+                  <button type="button" class="contact__button button" id="contact-btn">
+                     Copy email <i class="ri-file-copy-line"></i>
+                     <span class="contact__email" id="contact-email">aniket.singhh23@gmail.com</span>
+                  </button>
+               </div>
+
+               <div class="contact__content grid">
+                  <div class="contact__info grid">
+                     <div>
+                        <h3 class="contact__title">Email</h3>
+                        <address class="contact__address">aniket.singhh23@gmail.com</address>
+                     </div>
+
+                     <div>
+                        <h3 class="contact__title">Location</h3>
+                        <address class="contact__address">Raipur, India</address>
+                     </div>
+                  </div>
+
+                  <div class="contact__social grid">
+                     <div>
+                        <h3 class="contact__title">Social Media</h3>
+
+                        <div class="contact__links">
+                           <a href="https://github.com/aniketsinghh23" target="_blank" rel="noopener noreferrer" class="contact__link">
+                              GitHub <i class="ri-arrow-right-up-long-line"></i>
+                           </a>
+
+                           <a href="mailto:aniket.singhh23@gmail.com" class="contact__link">
+                              Email <i class="ri-arrow-right-up-long-line"></i>
+                           </a>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
          </section>
       </main>
 
       <!--==================== FOOTER ====================-->
       <footer class="footer grid">
-         
+         <div class="blob-animate"></div>
+
+         <div class="footer__copy">
+            All Rights Reserved By <span>Aniket Singh</span>
+         </div>
+
+         <div class="footer__year">
+            &#169; <span id="footer-year"></span>
+         </div>
       </footer>
-      
+
       <!--=============== SCROLLREVEAL ===============-->
       <script src="assets/js/scrollreveal.min.js"></script>
 

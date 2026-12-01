@@ -1,17 +1,18 @@
-# Responsive Portfolio Website Anid
-## [Watch it on youtube](https://youtu.be/qxxanKFR7js)
-### Responsive Portfolio Website Anid
+# Aniket Singh — Developer Portfolio
 
-- Responsive Portfolio Website Using HTML CSS And JavaScript
-- Contains animations when scrolling.
-- Smooth scrolling in each section.
-- Contains a beautiful dark theme.
-- The color of the project can be customized.
-- Custom cursor & animated shapes.
-- Slide-out projects, tabbed sections, & a copy email button.
-- Developed first with the Mobile First methodology, then for desktop.
-- Compatible with all mobile devices and with a beautiful and pleasant user interface.
+Personal responsive portfolio website for **Aniket Singh** (Computer Science & Engineering undergraduate, Python Developer, and Data & AI Enthusiast), built with HTML, CSS, and JavaScript.
 
-💙 Join the channel to see more videos like this. [Bedimcode](https://www.youtube.com/@Bedimcode)
+## Sections & Features
+- **Home:** Animated hero split-text roles (Anime.js), custom cursor, GitHub & email links, and downloadable resume.
+- **About:** Personal introduction and resume download CTA.
+- **Projects:** Interactive Swiper.js carousel featuring *GapFinder AI*, *ScamShield AI*, *Life in Loops*, *AnytimeInvest Data Pipeline*, and *SitePulse*.
+- **Experience & Education:** Tabbed timeline for internships (*Zidio Pvt. Ltd.*, *AnytimeInvest*) and B.Tech CSE (*Amity University Chhattisgarh, Raipur*).
+- **Skills & Services:** Expandable accordion cards for *Software & Web Development* and *Data & AI Solutions*.
+- **Contact & Footer:** One-click copy email (`aniket.singhh23@gmail.com`), location (`Raipur, India`), GitHub link, and dynamic copyright year.
 
-![preview img](/preview.png)
+## Running Locally
+Serve `responsive-portfolio-website-Anid` with any static file server:
+```bash
+python -m http.server 8080
+```
+Then open `http://localhost:8080`.
