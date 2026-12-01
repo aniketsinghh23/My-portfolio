@@ -1,0 +1,23 @@
+# Helper & personal draft notes
+my-details.md
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE directories
+.vscode/
+.idea/
+*.swp
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# Environment & build artifacts
+.env
+.env.local
+node_modules/
+__pycache__/
+.vercel/
